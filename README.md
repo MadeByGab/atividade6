@@ -75,11 +75,9 @@ http://localhost:8080
 ## Funcionalidades entregues
 
 - Login com sessão
-- Logout
 - Recuperação de senha orientativa
 - Cadastro de funcionário
 - Edição de funcionário
-- Visualização de registro
 - Exclusão com confirmação
 - Busca por nome, cargo ou e-mail
 - Paginação com 5 registros por página
